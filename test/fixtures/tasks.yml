@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: MyString
+  completed: false
+  created_at: 2025-07-21 16:36:19
+
+two:
+  title: MyString
+  completed: false
+  created_at: 2025-07-21 16:36:19

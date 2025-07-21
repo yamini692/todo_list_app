@@ -1,0 +1,12 @@
+<div class="d-flex justify-content-center align-items-center" style="min-height: 60vh;">
+  <div class="w-50">
+    <h1><%= @task.title %></h1>
+
+    <p>
+      Status: <%= @task.completed ? "Completed" : "Incomplete" %>
+    </p>
+
+    <%= link_to "Edit", edit_task_path(@task) %> |
+    <%= link_to "Back", tasks_path %>
+  </div>
+</div>
